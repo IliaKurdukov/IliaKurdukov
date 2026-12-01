@@ -3,7 +3,7 @@
 ## 👨‍💻 Обо мне
 - Аналитик данных
 <!-- EXPERIENCE_START -->
-- Опыт работы: 2 года 6 месяцев
+- Опыт работы: 2 года 7 месяцев
 <!-- EXPERIENCE_END -->
 
 
@@ -45,7 +45,7 @@
 <!-- LEETCODE_STATS -->
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Профиль-FFA116?style=flat&logo=leetcode)](https://leetcode.com/Ilia_Kurdyukov/)
-**Ранг**: 269 039 
+**Ранг**: 269 159 
 
 
 ```mermaid
@@ -56,7 +56,7 @@ pie title Решено задач: 451
    "Hard" : 28
 ```
 
-*Обновлено: 29.11.2026 19:48*
+*Обновлено: 01.12.2026 00:48*
 <!-- LEETCODE_STATS_END -->
 
 ## 📫 Контакты 
