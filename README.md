@@ -45,18 +45,18 @@
 <!-- LEETCODE_STATS -->
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Профиль-FFA116?style=flat&logo=leetcode)](https://leetcode.com/Ilia_Kurdyukov/)
-**Ранг**: 267 397 
+**Ранг**: 267 512 
 
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#1CBAC8', 'pie2': '#FEB700', 'pie3': '#F63737' }, 'config': {'width': 300, 'height': 200}}}%%
-pie title Решено задач: 454
+pie title Решено задач: 455
    "Easy" : 242
-   "Medium" : 184
+   "Medium" : 185
    "Hard" : 28
 ```
 
-*Обновлено: 12.12.2026 04:56*
+*Обновлено: 13.12.2026 03:42*
 <!-- LEETCODE_STATS_END -->
 
 ## 📫 Контакты 
